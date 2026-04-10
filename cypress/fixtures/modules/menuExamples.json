@@ -1,0 +1,5 @@
+{
+  "gestaoUsuarios": ["Usuários", "Roles", "Perfil", "Agrupamento"],
+  "financeiro": ["Deposito antecipado", "Faturamento"],
+  "administrativoConsulta": ["Grupo", "Unidade"]
+}
